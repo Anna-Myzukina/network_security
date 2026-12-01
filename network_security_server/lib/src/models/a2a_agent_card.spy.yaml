@@ -1,0 +1,11 @@
+class: A2aAgentCard
+fields:
+  agentId: String
+  name: String
+  description: String
+  version: String
+  protocolVersion: String
+  modelName: String
+  supportedInterfaces: List<String>
+  capabilities: List<String>
+  skills: List<String>

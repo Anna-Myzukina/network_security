@@ -1,0 +1,28 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+agent:
+  - getAgentCards:
+  - runSecurityPipeline:
+  - getRecentTasks:
+  - resolveAuthRequiredTask:
+network:
+  - getDashboardStatus:
+  - scanApartment:
+  - toggleQuarantine:
+  - resolveIncident:
+  - streamAiCopilotSurface:
+greeting:
+  - hello:

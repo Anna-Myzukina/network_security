@@ -1,0 +1,23 @@
+class: A2aTask
+table: a2a_task
+fields:
+  ownerUserId: UuidValue?
+  taskId: String
+  parentTaskId: String?
+  agentName: String
+  modelUsed: String
+  state: String
+  scanMode: String, default='live'
+  targetDeviceId: int?
+  targetDeviceName: String?
+  summary: String
+  artifactJson: String
+  requiresQuarantineApproval: bool, default=false
+  createdAt: DateTime, default=now
+  updatedAt: DateTime, default=now
+indexes:
+  a2a_task_owner_idx:
+    fields: ownerUserId
+  a2a_task_id_idx:
+    fields: taskId
+    unique: true

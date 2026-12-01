@@ -1,0 +1,8 @@
+class: A2aArtifact
+fields:
+  artifactId: String
+  name: String
+  mimeType: String
+  summary: String
+  payloadJson: String
+  createdAt: DateTime

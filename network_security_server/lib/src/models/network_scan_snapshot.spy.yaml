@@ -1,0 +1,12 @@
+class: NetworkScanSnapshot
+fields:
+  devices: List<NetworkDevice>
+  incidents: List<SecurityIncident>
+  scannedAt: DateTime
+  totalBandwidthMbps: double
+  activeThreatCount: int
+  quarantinedCount: int
+  scanMode: String
+  subnetCidr: String
+  hostIp: String
+  scanDurationMs: int

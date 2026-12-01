@@ -1,0 +1,26 @@
+class: NetworkDevice
+table: network_device
+fields:
+  ownerUserId: UuidValue?
+  scanMode: String, default='demo'
+  connectionType: String, default='wifi'
+  proximityMeters: double?
+  deviceKey: String
+  name: String
+  deviceType: String
+  room: String
+  ipAddress: String
+  macAddress: String
+  vendor: String
+  bandwidthMbps: double
+  signalStrengthDbm: int
+  latencyMs: int
+  openPortsSummary: String
+  isOnline: bool, default=true
+  isQuarantined: bool, default=false
+  threatScore: int, default=0
+  statusNote: String
+  lastScanAt: DateTime, default=now
+indexes:
+  network_device_owner_idx:
+    fields: ownerUserId

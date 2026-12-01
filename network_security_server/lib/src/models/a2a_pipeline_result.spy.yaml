@@ -1,0 +1,8 @@
+class: A2aPipelineResult
+fields:
+  agentCards: List<A2aAgentCard>
+  tasks: List<A2aTask>
+  artifacts: List<A2aArtifact>
+  snapshot: NetworkScanSnapshot
+  usedGemini: bool
+  statusMessage: String

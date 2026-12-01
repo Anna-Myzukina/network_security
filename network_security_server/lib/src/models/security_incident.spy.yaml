@@ -1,0 +1,19 @@
+class: SecurityIncident
+table: security_incident
+fields:
+  ownerUserId: UuidValue?
+  scanMode: String, default='demo'
+  deviceId: int
+  deviceName: String
+  ipAddress: String
+  severity: String
+  title: String
+  summary: String
+  recommendedAction: String
+  isResolved: bool, default=false
+  detectedAt: DateTime, default=now
+indexes:
+  security_incident_owner_idx:
+    fields: ownerUserId
+  security_incident_device_idx:
+    fields: deviceId
