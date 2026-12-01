@@ -4,8 +4,10 @@
 [![Serverpod](https://img.shields.io/badge/Serverpod-4.1.2-00B4D8?logo=dart&logoColor=white)](https://serverpod.dev)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Persistence-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![A2A + A2UI](https://img.shields.io/badge/AI_Copilot-A2A_v1.0_%2B_A2UI_v1.0-6366F1)](#ai-security-copilot-a2a--a2ui)
-[![Serverpod Cloud](https://img.shields.io/badge/Cloud_Ready-Serverpod_Cloud-10B981)](https://docs.serverpod.dev/cloud)
+[![Serverpod Cloud](https://img.shields.io/badge/Live_Demo-gdg--munster--demo.serverpod.space-10B981?logo=googlechrome&logoColor=white)](https://gdg-munster-demo.serverpod.space/)
 [![Open Source](https://img.shields.io/badge/Open_Source-PRs_Welcome-EC4899)](#contributing--collaboration)
+
+> **Live Demo**: Try **AetherGlass Home Network Sentinel** right now in your browser at **[gdg-munster-demo.serverpod.space](https://gdg-munster-demo.serverpod.space/)** (hosted on Serverpod Cloud).
 
 **AetherGlass Home Network Sentinel** is an open-source, full-stack home Wi-Fi and Bluetooth security monitor created by **Anna Muzykina** and built with **Flutter**, **Serverpod**, **PostgreSQL**, and **Google Genkit**. It pairs a refractive **Liquid Glass + Asymmetric Bento Grid** interface with dual-band local device discovery, per-user PostgreSQL persistence, one-swipe device quarantine, and a streaming multi-agent **AI Security Copilot**.
 
