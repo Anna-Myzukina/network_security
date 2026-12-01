@@ -1,4 +1,4 @@
-# AetherGlass — Home Network Sentinel
+# Home Network Sentinel (`network_security`)
 
 [![Flutter](https://img.shields.io/badge/Flutter-3.44+-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
 [![Serverpod](https://img.shields.io/badge/Serverpod-4.1.2-00B4D8?logo=dart&logoColor=white)](https://serverpod.dev)
@@ -7,9 +7,9 @@
 [![Serverpod Cloud](https://img.shields.io/badge/Live_Demo-gdg--munster--demo.serverpod.space-10B981?logo=googlechrome&logoColor=white)](https://gdg-munster-demo.serverpod.space/)
 [![Open Source](https://img.shields.io/badge/Open_Source-PRs_Welcome-EC4899)](#contributing--collaboration)
 
-> **Live Demo**: Try **AetherGlass Home Network Sentinel** right now in your browser at **[gdg-munster-demo.serverpod.space](https://gdg-munster-demo.serverpod.space/)** (hosted on Serverpod Cloud).
+> **Live Demo**: Try **Home Network Sentinel** right now in your browser at **[gdg-munster-demo.serverpod.space](https://gdg-munster-demo.serverpod.space/)** (hosted on Serverpod Cloud).
 
-**AetherGlass Home Network Sentinel** is an open-source, full-stack home Wi-Fi and Bluetooth security monitor created by **Anna Muzykina** and built with **Flutter**, **Serverpod**, **PostgreSQL**, and **Google Genkit**. It pairs a refractive **Liquid Glass + Asymmetric Bento Grid** interface with dual-band local device discovery, per-user PostgreSQL persistence, one-swipe device quarantine, and a streaming multi-agent **AI Security Copilot**.
+**Home Network Sentinel** (`network_security`) is an open-source, full-stack home Wi-Fi and Bluetooth security monitor created by **Anna Muzykina** and built with **Flutter**, **Serverpod**, **PostgreSQL**, and **Google Genkit**. It pairs a refractive **Liquid Glass + Asymmetric Bento Grid** interface with dual-band local device discovery, per-user PostgreSQL persistence, one-swipe device quarantine, and a streaming multi-agent **AI Security Copilot**.
 
 ---
 
@@ -33,7 +33,7 @@
 
 Modern apartments are filled with phones, laptops, smart TVs, cameras, wearables, and IoT appliances—many using randomized private MAC addresses alongside devices that quietly expose insecure local ports (such as unencrypted RTSP `554` or Telnet `23`).
 
-**AetherGlass** gives homeowners a clear, real-time picture of every device in their home without false-positive noise:
+**Home Network Sentinel** gives homeowners a clear, real-time picture of every device in their home without false-positive noise:
 
 1. **Discover** real Wi-Fi LAN and Bluetooth/BLE devices directly from the native desktop app or local Serverpod host—or explore immediately in the browser using the built-in 8-device **Demo Lab**.
 2. **Audit** your network with a two-stage AI agent pipeline that separates harmless household devices (like rotating Apple Private Wi-Fi MACs) from genuine exposed-port or close-range BLE risks.

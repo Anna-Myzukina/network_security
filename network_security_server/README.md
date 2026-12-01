@@ -1,4 +1,4 @@
-# AetherGlass — Serverpod Backend (`network_security_server`)
+# Home Network Sentinel — Serverpod Backend (`network_security_server`)
 
 [![Serverpod](https://img.shields.io/badge/Serverpod-4.1.2-00B4D8?logo=dart&logoColor=white)](https://serverpod.dev)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ORM-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org)
@@ -6,7 +6,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Serverpod_Cloud-10B981)](https://gdg-munster-demo.serverpod.space/)
 [![Open Source](https://img.shields.io/badge/Open_Source-Collaborators_Welcome-EC4899)](../README.md#contributing--collaboration)
 
-Backend server for **AetherGlass Home Network Sentinel**—powering dual-band Wi-Fi + Bluetooth/BLE telemetry persistence, per-user authentication, device quarantine policies, **Serverpod Cloud** synchronization, and the **A2A v1.0 / A2UI v1.0** AI Security Copilot.
+Backend server for **Home Network Sentinel** (`network_security`)—powering dual-band Wi-Fi + Bluetooth/BLE telemetry persistence, per-user authentication, device quarantine policies, **Serverpod Cloud** synchronization, and the **A2A v1.0 / A2UI v1.0** AI Security Copilot.
 
 > Looking for the full workspace overview and architecture diagram? See the root [README.md](../README.md).
 

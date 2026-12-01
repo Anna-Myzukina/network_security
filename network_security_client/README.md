@@ -1,4 +1,4 @@
-# AetherGlass — Serverpod Client (`network_security_client`)
+# Home Network Sentinel — Serverpod Client (`network_security_client`)
 
 Generated type-safe Dart RPC client and serialized data models shared between `network_security_server` and `network_security_flutter`.
 

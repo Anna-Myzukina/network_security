@@ -1,6 +1,6 @@
-# AetherGlass — Flutter App (`network_security_flutter`)
+# Home Network Sentinel — Flutter App (`network_security_flutter`)
 
-Frontend application for **AetherGlass Home Network Sentinel**, featuring a **2026 Liquid Glass + Asymmetric Bento Grid** design across Web and native desktop/mobile targets.
+Frontend application for **Home Network Sentinel** (`network_security`), featuring a **2026 Liquid Glass + Asymmetric Bento Grid** design across Web and native desktop/mobile targets.
 
 > **Live Demo**: [gdg-munster-demo.serverpod.space](https://gdg-munster-demo.serverpod.space/) • For full architecture, API endpoints, and setup instructions, see the root [README.md](../README.md).
 
