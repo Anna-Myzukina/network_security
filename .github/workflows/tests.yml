@@ -15,7 +15,7 @@ jobs:
       SERVERPOD_PASSWORD_redis: 'ynGfaRfRQKW2AWNoO83QmrM1ZGvksAiK'
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: subosito/flutter-action@v2
         with:
@@ -26,7 +26,7 @@ jobs:
       # The binaries are downloaded once and cached here between runs. The
       # bundle changes with the Serverpod version, so the version is in the key.
       - name: Cache embedded PostgreSQL binaries
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: ~/.cache/serverpod/pg-binaries
           key: serverpod-pg-binaries-${{runner.os}}-${{env.VERSION}}
