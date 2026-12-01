@@ -30,14 +30,17 @@ void main() {
     );
 
     test(
-      'when calling scanApartment in live mode then real LAN hosts or cloud demo fallback are returned',
+      'when calling scanApartment in live mode outside development then LIVE LAN returns empty LOCAL-ONLY snapshot for privacy',
       () async {
         final snapshot = await endpoints.network.scanApartment(
           sessionBuilder,
           mode: 'live',
         );
-        expect(snapshot.devices.isNotEmpty, isTrue);
-        expect(snapshot.subnetCidr, contains('/24'));
+        expect(snapshot.scanMode, 'live');
+        expect(snapshot.devices, isEmpty);
+        expect(snapshot.incidents, isEmpty);
+        expect(snapshot.subnetCidr, 'LOCAL-ONLY');
+        expect(snapshot.hostIp, '0.0.0.0');
       },
     );
 
