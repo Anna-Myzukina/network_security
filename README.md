@@ -12,6 +12,8 @@
 >
 > **Companion Tutorial**: This repository is the full source code for the freeCodeCamp hands-on guide — **[How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity](https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system)**.
 
+![How to Build an Agentic Home Network Security System — freeCodeCamp tutorial banner](screenshot/Screenshot%202026-12-08%20at%2023.24.04.png)
+
 **Home Network Sentinel** (`network_security`) is an open-source, full-stack home Wi-Fi and Bluetooth security monitor created by **Anna Muzykina** and built with **Flutter**, **Serverpod**, **PostgreSQL**, and **Google Genkit**. It pairs a refractive **Liquid Glass + Asymmetric Bento Grid** interface with dual-band local device discovery, per-user PostgreSQL persistence, one-swipe device quarantine, and a streaming multi-agent **AI Security Copilot**.
 
 ---
@@ -157,17 +159,31 @@ Clicking **AI COPILOT** runs a two-stage **Agent-to-Agent (A2A v1.0)** pipeline 
 
 ## Getting Started
 
-### Option 1: Serverpod App Studio (Recommended)
+### 1. Clone the Repository
 
-1. Open the **`network_security`** project folder in **Serverpod App Studio**.
-2. App Studio automatically starts PostgreSQL, the Serverpod backend, and the live Flutter preview side by side.
+If you just want to try or experiment with the project locally (no fork required):
+
+```bash
+git clone https://github.com/Anna-Myzukina/network_security.git
+cd network_security
+```
+
+### 2. Run the App
+
+#### Option A: Serverpod App Studio (Recommended)
+
+1. Open the cloned **`network_security`** folder in **Serverpod App Studio**.
+2. App Studio automatically installs dependencies, starts PostgreSQL, launches the Serverpod backend, and opens the live Flutter preview side by side.
 3. Use the preview toolbar to switch between phone and desktop viewports, view live server logs (**Logs → Show Logs**), or click **Hot Restart** (⚡) after changes.
 
-### Option 2: Command Line
+#### Option B: Command Line
 
 **Prerequisites**: Flutter `^3.44.4`, Dart `^3.12.2`, and the Serverpod CLI (`4.1.2`).
 
 ```bash
+# Install workspace dependencies
+dart pub get
+
 # Start the Serverpod development runner (database, server, codegen, and web app)
 cd network_security_server
 serverpod start
