@@ -5,9 +5,12 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Persistence-336791?logo=postgresql&logoColor=white)](https://www.postgresql.org)
 [![A2A + A2UI](https://img.shields.io/badge/AI_Copilot-A2A_v1.0_%2B_A2UI_v1.0-6366F1)](#ai-security-copilot-a2a--a2ui)
 [![Serverpod Cloud](https://img.shields.io/badge/Live_Demo-gdg--munster--demo.serverpod.space-10B981?logo=googlechrome&logoColor=white)](https://gdg-munster-demo.serverpod.space/)
+[![freeCodeCamp](https://img.shields.io/badge/Tutorial-freeCodeCamp-0A0A23?logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system)
 [![Open Source](https://img.shields.io/badge/Open_Source-PRs_Welcome-EC4899)](#contributing--collaboration)
 
 > **Live Demo**: Try **Home Network Sentinel** right now in your browser at **[gdg-munster-demo.serverpod.space](https://gdg-munster-demo.serverpod.space/)** (hosted on Serverpod Cloud).
+>
+> **Companion Tutorial**: This repository is the full source code for the freeCodeCamp hands-on guide — **[How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity](https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system)**.
 
 **Home Network Sentinel** (`network_security`) is an open-source, full-stack home Wi-Fi and Bluetooth security monitor created by **Anna Muzykina** and built with **Flutter**, **Serverpod**, **PostgreSQL**, and **Google Genkit**. It pairs a refractive **Liquid Glass + Asymmetric Bento Grid** interface with dual-band local device discovery, per-user PostgreSQL persistence, one-swipe device quarantine, and a streaming multi-agent **AI Security Copilot**.
 

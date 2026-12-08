@@ -9,6 +9,7 @@ import '../main.dart';
 import '../theme/liquid_glass_theme.dart';
 import '../widgets/ai_copilot_bento_slot.dart';
 import '../widgets/device_bento_tile.dart';
+import '../widgets/glassmorphic_wordmark/glassmorphic_wordmark_banner.dart';
 import '../widgets/radar_bento_tile.dart';
 import '../widgets/security_alerts_bento_slot.dart';
 
@@ -392,62 +393,19 @@ class _HomeNetworkMonitorScreenState extends State<HomeNetworkMonitorScreen>
   Widget _buildTopNavigationHeader(LiquidGlassPalette palette) {
     final isSignedIn = client.auth.isAuthenticated;
 
-    return Wrap(
-      spacing: 16,
-      runSpacing: 12,
-      alignment: WrapAlignment.spaceBetween,
-      crossAxisAlignment: WrapCrossAlignment.center,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Container(
-                  width: 8,
-                  height: 8,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: palette.cyanBio,
-                    boxShadow: [
-                      BoxShadow(
-                        color: palette.cyanBio.withValues(alpha: 0.55),
-                        blurRadius: 6,
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: 7),
-                Text(
-                  'AETHERGLASS • APARTMENT MESH',
-                  style: LiquidGlassTokens.monoReadout(
-                    size: 10,
-                    weight: FontWeight.w700,
-                    color: palette.cyanBio,
-                    letterSpacing: 1.0,
-                  ),
-                ),
-              ],
-            ),
-            const SizedBox(height: 5),
-            FittedBox(
-              fit: BoxFit.scaleDown,
-              alignment: Alignment.centerLeft,
-              child: Text(
-                'Home Network Sentinel',
-                maxLines: 1,
-                style: LiquidGlassTokens.displayTitle(
-                  size: 25,
-                  color: palette.textPrimary,
-                ),
-              ),
-            ),
-          ],
+        GlassmorphicWordmarkBanner(
+          word: 'NetworkSecurity',
+          subtitle: 'HOME NETWORK SENTINEL • APARTMENT MESH',
+          onTap: _isScanning ? null : _triggerApartmentScan,
         ),
+        const SizedBox(height: 14),
         Wrap(
           spacing: 10,
           runSpacing: 8,
+          alignment: WrapAlignment.spaceBetween,
           crossAxisAlignment: WrapCrossAlignment.center,
           children: [
             // Live LAN vs Demo Lab mode toggle
